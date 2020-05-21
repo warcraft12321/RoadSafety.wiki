@@ -1,6 +1,8 @@
-[March](#March) | [April](#April) | [May](#May) | [June](#June) | [July](#July) | [August](#August) 
+[February](#February) | [March](#March) | [April](#April) | [May](#May) | [June](#June) | [July](#July) | [August](#August) 
 
-## October
-**[11/10/19]** HyperFoods project proposal;
+## February
+**[19/02/20]** MRes 2nd project proposal;
 
-**[15/10/19]** Project allocation;
+**[24/02/20]** _Road Safety for Cyclists in London_ project allocation;
+
+## March
