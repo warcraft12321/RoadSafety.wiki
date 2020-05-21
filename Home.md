@@ -1,4 +1,4 @@
-[March](#March) | [December](#December) | [January](#January) | [February](#February) | [March](#March) 
+[March](#March) | [April](#April) | [May](#May) | [June](#June) | [July](#July) | [August](#August) 
 
 ## October
 **[11/10/19]** HyperFoods project proposal;
