@@ -25,4 +25,4 @@
 
 ## August
 * Article write-up. YOLOv5 real-time demo [video](https://www.youtube.com/watch?v=ncwcWl-zOws) published;
-* Deadline: 20th August. |============   | 70%
+* Deadline: 20th August.
