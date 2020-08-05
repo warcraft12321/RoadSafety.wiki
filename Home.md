@@ -1,7 +1,7 @@
 [February](#February) | [March](#March) | [April](#April) | [May](#May) | [June](#June) | [July](#July) | [August](#August) 
 
 ## February
-MRes 2nd project proposal;
+* MRes 2nd project proposal;
 
 **[24/02/20]** _Road Safety for Cyclists in London_ project allocation;
 
