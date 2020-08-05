@@ -24,4 +24,5 @@
 * Data visualization. Correlation matrices (across the multiple detected objects), pie charts (providing an overview on the most common objects and labelled pixels), histograms (similarly to the previous) and LSOA maps (representing the distribution of the MS Coco classes in Greater London) were defined as main sources for visualizing all data from the project;
 
 ## August
-* Article write-up. YOLOv5 real-time demo [video](https://www.youtube.com/watch?v=ncwcWl-zOws) published. 
+* Article write-up. YOLOv5 real-time demo [video](https://www.youtube.com/watch?v=ncwcWl-zOws) published;
+* Deadline: 20th August. |============   | 70%
