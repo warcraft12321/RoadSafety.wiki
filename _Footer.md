@@ -1,1 +1,1 @@
-**Rita, Luís**; Ezzati, Majid & Nathvani, Ricky
+Rita, Luís; Nathvani, Ricky & Ezzati, Majid
