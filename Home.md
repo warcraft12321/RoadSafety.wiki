@@ -2,7 +2,7 @@
 
 ## February
 * MRes 2nd project proposal;
-* _Road Safety for Cyclists in London_ project allocation;
+* _Using Deep Learning to Identify Cyclists Risk Factors in London_ project allocation;
 
 ## March
 * Start of 2nd project;
